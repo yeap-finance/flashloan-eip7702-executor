@@ -1,0 +1,17 @@
+{
+  "lib/ds-test": {
+    "rev": "e282159d5170298eb2455a6c05280ab5a73a4ef0"
+  },
+  "lib/erc7579-implementation": {
+    "rev": "16138d1afd4e9711f6c1425133538837bd7787b5"
+  },
+  "lib/forge-std": {
+    "rev": "ae570fec082bfe1c1f45b0acca4a2b4f84d345ce"
+  },
+  "lib/morpho-blue": {
+    "rev": "d60e123cd7e0bb1b39df7369847717237a7751cd"
+  },
+  "lib/openzeppelin-contracts": {
+    "rev": "105fa4e1b0832a6a40cb7ba6e545bb844f02a711"
+  }
+}

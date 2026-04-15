@@ -1,0 +1,5 @@
+@erc7579/=lib/erc7579-implementation/src/
+@morpho-blue/=lib/morpho-blue/src/
+@openzeppelin/contracts/=lib/openzeppelin-contracts/contracts/
+ds-test/=lib/ds-test/src/
+forge-std/=lib/forge-std/src/

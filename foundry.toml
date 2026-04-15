@@ -1,0 +1,23 @@
+[profile.default]
+auto_detect_solc = false
+auto_detect_remappings = false
+src = "src"
+test = "test"
+script = "script"
+out = "out"
+libs = ["lib"]
+solc = "0.8.23"
+evm_version = "london"
+optimizer = true
+
+fs_permissions = [{ access = "read", path = "./out"},{ access = "read", path = "./broadcast"}, { access = "read-write", path = "./deployments"}]
+
+[fmt]
+bracket_spacing = true
+int_types = "long"
+line_length = 132
+multiline_func_header = "all"
+number_underscore = "preserve"
+quote_style = "double"
+tab_width = 4
+wrap_comments = true
